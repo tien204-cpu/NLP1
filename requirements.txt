@@ -1,0 +1,10 @@
+torch
+numpy<2
+tqdm
+nltk
+matplotlib
+streamlit
+PS D:\doan\NLP1> D:/anaconda/envs/pyspark-env/python.exe train.py
+Training finished in 1658m 36s
+Best validation loss: 3.6970 at epoch 15
+Test BLEU: 42.33
